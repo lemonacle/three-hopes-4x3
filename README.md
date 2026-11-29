@@ -16,6 +16,9 @@ To revert, disable the mod and restart the game.
 - Anchors the battle and camp HUD, dialogue, and map overlays to the appropriate edges.
 - Center-crops the shared pre-battle and Battle Results backdrop to fill the frame.
 - Preserves letterboxing for chapter title cards and videos.
+- Fits the War Map destination borders to the top and bottom of the 4:3 frame.
+- Keeps Training Points and Activity Points top-anchored when the camp menu opens.
+- Corrects character proportions in the paired Warrior Special intro when an adjutant is assigned.
 
 ## Compatibility
 
